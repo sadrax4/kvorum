@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Build stage: compile static binaries with build information baked in.
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 
 ARG VERSION=dev
 ARG COMMIT=unknown
